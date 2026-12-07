@@ -34,10 +34,13 @@ svg text{font-family:inherit}
 .it .m{display:flex;justify-content:space-between;font-size:12px;color:var(--mut)}.it .r{display:flex;align-items:center;gap:10px;margin:8px 0;font-size:16px}.it .r img{width:28px;height:28px;object-fit:contain}
 .it .s{font-weight:800;font-size:18px;padding:0 6px}.it .t{color:var(--mut);font-size:14px}
 .f button{background:var(--card2);color:var(--txt);border:1px solid var(--line);border-radius:999px;padding:6px 14px;margin:4px 4px 4px 0;cursor:pointer}.f button.on{background:var(--acc);color:#0b1220;border-color:var(--acc)}</style></head>
-<body><div class="wrap"><h1>Football Intelligence</h1><p class="mut">Informes automáticos de partidos de LaLiga y Premier League: datos, gráficos, modelo previo y análisis. 1 informes.</p>
-<div class="f"><button class="on" data-l="">Todas</button><button data-l="La Liga">La Liga</button></div>
+<body><div class="wrap"><h1>Football Intelligence</h1><p class="mut">Informes automáticos de partidos de LaLiga y Premier League: datos, gráficos, modelo previo y análisis. 2 informes.</p>
+<div class="f"><button class="on" data-l="">Todas</button><button data-l="La Liga">La Liga</button><button data-l="Premier League">Premier League</button></div>
 <div id="lst"><a class="it" data-liga="La Liga" href="partidos/2026-11-30-espanyol-getafe-1570467.html">
     <div class="m"><span>La Liga · Fecha 14</span><span>30 nov 2026</span></div>
     <div class="r"><img src="https://media.api-sports.io/football/teams/540.png" alt=""><b>Espanyol</b><span class="s">0 – 0</span><b>Getafe</b><img src="https://media.api-sports.io/football/teams/546.png" alt=""></div>
-    <div class="t">Espanyol y Getafe igualan 0-0 en el RCDE Stadium en un duelo de escasa efectividad</div></a></div><footer>Actualizado 2026-12-07 17:35 UTC · Datos: API-Football · Análisis: Gemini.</footer></div>
+    <div class="t">Espanyol y Getafe igualan 0-0 en el RCDE Stadium en un duelo de escasa efectividad</div></a><a class="it" data-liga="Premier League" href="partidos/2026-11-23-brentford-everton-1557469.html">
+    <div class="m"><span>Premier League · Fecha 11</span><span>23 nov 2026</span></div>
+    <div class="r"><img src="https://media.api-sports.io/football/teams/55.png" alt=""><b>Brentford</b><span class="s">4 – 0</span><b>Everton</b><img src="https://media.api-sports.io/football/teams/45.png" alt=""></div>
+    <div class="t">Brentford 4-0 Everton: dos goles tempranos, una roja y una goleada con respaldo en el xG</div></a></div><footer>Actualizado 2026-12-07 19:31 UTC · Datos: API-Football · Análisis: Gemini.</footer></div>
 <script>document.querySelectorAll('.f button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.f button').forEach(x=>x.classList.remove('on'));b.classList.add('on');document.querySelectorAll('.it').forEach(i=>i.style.display=(!b.dataset.l||i.dataset.liga===b.dataset.l)?'':'none')});</script></body></html>
