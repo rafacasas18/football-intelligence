@@ -1,0 +1,43 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Football Intelligence · Informes</title>
+<style>
+:root{--bg:#0b1220;--card:#131c2e;--card2:#18233a;--line:#24324d;--txt:#e8edf6;--mut:#94a3bd;--loc:#38bdf8;--vis:#f97316;--ok:#22c55e;--warn:#eab308;--bad:#ef4444;--acc:#a78bfa}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--txt);font:15px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+a{color:var(--loc)}.wrap{max-width:1040px;margin:0 auto;padding:20px 16px 60px}
+.top{display:flex;justify-content:space-between;align-items:center;font-size:13px;color:var(--mut);margin-bottom:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:14px 0}
+h1{font-size:26px;line-height:1.2;margin:6px 0 6px}h2{font-size:17px;margin:0 0 12px;letter-spacing:.2px}h3{font-size:15px;margin:0 0 6px}
+.mut{color:var(--mut)}.small{font-size:13px}
+.score{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:12px;text-align:center}
+.team img{width:64px;height:64px;object-fit:contain}.team .n{font-weight:700;font-size:17px;margin-top:6px}
+.res{font-size:46px;font-weight:800;letter-spacing:2px}.ht{font-size:13px;color:var(--mut)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+@media(max-width:760px){.grid2,.grid3{grid-template-columns:1fr}.res{font-size:38px}h1{font-size:22px}}
+.kpi{background:var(--card2);border-radius:12px;padding:12px;text-align:center}.kpi .v{font-size:22px;font-weight:800}.kpi .l{font-size:12px;color:var(--mut)}
+.loc{color:var(--loc)}.vis{color:var(--vis)}
+.cmp{display:grid;grid-template-columns:56px 1fr 150px 1fr 56px;align-items:center;gap:8px;margin:7px 0;font-size:14px}
+.cmp .lab{text-align:center;color:var(--mut);font-size:12.5px}.cmp .vl{text-align:right;font-weight:700}.cmp .vr{font-weight:700}
+.bar{height:10px;background:var(--card2);border-radius:6px;overflow:hidden;display:flex}.bar.l{justify-content:flex-end}
+.bar span{display:block;height:100%}.bar.l span{background:var(--loc)}.bar.r span{background:var(--vis)}
+.chip{display:inline-block;padding:2px 8px;border-radius:999px;font-size:12px;font-weight:700;margin:2px}
+.G{background:#14532d;color:#86efac}.E{background:#3f3f46;color:#e4e4e7}.P{background:#7f1d1d;color:#fca5a5}
+.key{border-left:3px solid var(--acc);padding:6px 12px;margin:10px 0;background:var(--card2);border-radius:0 10px 10px 0}
+table{width:100%;border-collapse:collapse;font-size:13.5px}th,td{padding:7px 6px;border-bottom:1px solid var(--line);text-align:left}th{color:var(--mut);font-weight:600;font-size:12px}
+td.n{text-align:right;font-variant-numeric:tabular-nums}
+.prob{display:flex;height:28px;border-radius:8px;overflow:hidden;font-size:12.5px;font-weight:700}
+.prob div{display:flex;align-items:center;justify-content:center;color:#0b1220}
+.badge{font-size:11px;padding:2px 7px;border-radius:6px;background:var(--card2);color:var(--mut);border:1px solid var(--line)}
+.opinion{background:linear-gradient(135deg,#1e1b4b,#131c2e);border:1px solid #3730a3}
+footer{color:var(--mut);font-size:12px;margin-top:24px;line-height:1.6}
+svg text{font-family:inherit}
+
+.it{display:block;text-decoration:none;color:var(--txt);background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:10px 0}.it:hover{border-color:var(--acc)}
+.it .m{display:flex;justify-content:space-between;font-size:12px;color:var(--mut)}.it .r{display:flex;align-items:center;gap:10px;margin:8px 0;font-size:16px}.it .r img{width:28px;height:28px;object-fit:contain}
+.it .s{font-weight:800;font-size:18px;padding:0 6px}.it .t{color:var(--mut);font-size:14px}
+.f button{background:var(--card2);color:var(--txt);border:1px solid var(--line);border-radius:999px;padding:6px 14px;margin:4px 4px 4px 0;cursor:pointer}.f button.on{background:var(--acc);color:#0b1220;border-color:var(--acc)}</style></head>
+<body><div class="wrap"><h1>Football Intelligence</h1><p class="mut">Informes automáticos de partidos de LaLiga y Premier League: datos, gráficos, modelo previo y análisis. 1 informes.</p>
+<div class="f"><button class="on" data-l="">Todas</button><button data-l="La Liga">La Liga</button></div>
+<div id="lst"><a class="it" data-liga="La Liga" href="partidos/2026-11-30-espanyol-getafe-1570467.html">
+    <div class="m"><span>La Liga · Fecha 14</span><span>30 nov 2026</span></div>
+    <div class="r"><img src="https://media.api-sports.io/football/teams/540.png" alt=""><b>Espanyol</b><span class="s">0 – 0</span><b>Getafe</b><img src="https://media.api-sports.io/football/teams/546.png" alt=""></div>
+    <div class="t">Espanyol y Getafe igualan 0-0 en el RCDE Stadium en un duelo de escasa efectividad</div></a></div><footer>Actualizado 2026-12-07 17:35 UTC · Datos: API-Football · Análisis: Gemini.</footer></div>
+<script>document.querySelectorAll('.f button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.f button').forEach(x=>x.classList.remove('on'));b.classList.add('on');document.querySelectorAll('.it').forEach(i=>i.style.display=(!b.dataset.l||i.dataset.liga===b.dataset.l)?'':'none')});</script></body></html>
