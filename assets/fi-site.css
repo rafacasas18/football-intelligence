@@ -15,3 +15,6 @@ h2.fecha{margin:22px 0 4px}
 .prev{display:block;text-decoration:none;color:var(--txt);background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin:10px 0}.prev:hover{border-color:var(--acc)}
 .prev .r{display:flex;align-items:center;gap:10px;margin:6px 0;font-size:15px}.prev .r img{width:24px;height:24px;object-fit:contain}.prev .m{display:flex;justify-content:space-between;font-size:12px;color:var(--mut)}
 .prev .prob{height:20px;font-size:11px}
+
+h2.sec{margin:26px 0 10px;font-size:20px}
+.tabs.vista{position:static;border-bottom:none;margin:14px 0}
