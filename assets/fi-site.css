@@ -31,7 +31,7 @@ h2.sec{margin:26px 0 10px;font-size:20px}
 .ley{display:flex;flex-wrap:wrap;gap:14px;margin-top:10px}.ley i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px;vertical-align:-1px}
 .ley .z-ucl{background:#3b82f6}.ley .z-uel{background:#f97316}.ley .z-uecl{background:#22c55e}.ley .z-desc{background:#ef4444}
 .pills.tj{margin:0}.pills.tj button{padding:4px 10px;font-size:12.5px}
-p.dia{margin:14px 0 2px;color:var(--mut);font-size:13px;text-transform:capitalize}
+p.dia{margin:14px 0 2px;color:var(--mut);font-size:13px;}p.dia::first-letter{text-transform:uppercase}
 @media(max-width:560px){.tt .fo{display:none}}
 .home2{margin-top:14px}.home2 .card{margin:0}
 .home>*,.home2>*{min-width:0}.head{flex-wrap:wrap;gap:4px 12px}
