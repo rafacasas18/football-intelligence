@@ -42,3 +42,8 @@ th.sort{cursor:pointer;user-select:none}th.sort:hover{color:var(--txt)}
 @media(max-width:760px){.sl{grid-template-columns:1fr}}
 .radar{max-width:520px;margin:0 auto}
 table.grid td.real{outline:2px solid #fff;outline-offset:-2px;font-weight:800}
+th.n{text-align:right}
+.fi-nav{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin:0 0 16px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.fi-nav .brand{color:var(--txt);font-weight:800;text-decoration:none;font-size:16px}
+.fi-nav nav{display:flex;gap:6px;flex-wrap:wrap}.fi-nav nav a{color:var(--mut);text-decoration:none;padding:6px 12px;border-radius:999px;font-size:14px;border:1px solid transparent}
+.fi-nav nav a:hover{color:var(--txt);border-color:var(--line)}.fi-nav nav a.on{background:var(--acc);color:#0b1220;font-weight:700}
