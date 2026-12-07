@@ -1,0 +1,11 @@
+.hero{padding:10px 0 4px}.hero h1{font-size:32px}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:14px 0}@media(max-width:760px){.tiles{grid-template-columns:1fr}}
+.tile{display:flex;flex-direction:column;gap:4px;text-decoration:none;color:var(--txt);background:linear-gradient(135deg,#1e1b4b,#131c2e);border:1px solid var(--line);border-radius:14px;padding:18px}
+.tile:hover{border-color:var(--acc)}.tile b{font-size:19px}.tile span{color:var(--mut);font-size:13px}
+.head{display:flex;justify-content:space-between;align-items:baseline}.head h2{margin:0}
+.it{display:block;text-decoration:none;color:var(--txt);background:var(--card2);border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin:10px 0}.it:hover{border-color:var(--acc)}
+#lst .it{background:var(--card)}
+.it .m{display:flex;justify-content:space-between;font-size:12px;color:var(--mut)}.it .r{display:flex;align-items:center;gap:10px;margin:8px 0;font-size:15px}.it .r img{width:26px;height:26px;object-fit:contain}
+.it .s{font-weight:800;font-size:17px;padding:0 6px}.it .t{color:var(--mut);font-size:14px}
+h2.fecha{margin:22px 0 4px}
+.filtros{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:10px}.filtros select,.filtros input{background:var(--card2);color:var(--txt);border:1px solid var(--line);border-radius:10px;padding:9px 12px;font:inherit;font-size:14px;min-width:200px}
