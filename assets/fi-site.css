@@ -18,3 +18,21 @@ h2.fecha{margin:22px 0 4px}
 
 h2.sec{margin:26px 0 10px;font-size:20px}
 .tabs.vista{position:static;border-bottom:none;margin:14px 0}
+/* v3: ventanas Inicio (tablas) · Próxima fecha · Informes */
+.pills.liga{margin:14px 0 16px}.pills.liga button{font-size:15px;padding:8px 18px}
+.home{display:grid;grid-template-columns:1.45fr 1fr;gap:14px;align-items:start}.home .col{display:grid;gap:14px}.home .col .card{margin:0}.home>.card{margin:0}
+@media(max-width:900px){.home{grid-template-columns:1fr}}
+.tt td,.tt th{padding:6px 5px}.tt td.n,.tt th.n{text-align:right}.tt .jn{display:flex;align-items:center;gap:8px;min-width:0}.tt .jn img{width:20px;height:20px;object-fit:contain;flex:none}
+.tt .jn span{display:flex;flex-direction:column;line-height:1.2}.tt .jn small{color:var(--mut);font-size:11.5px}
+.tt.pos td.ps{width:26px;text-align:center;font-weight:700;border-left:3px solid transparent}
+.tt.pos tr.z-ucl td.ps{border-left-color:#3b82f6}.tt.pos tr.z-uel td.ps{border-left-color:#f97316}.tt.pos tr.z-uecl td.ps{border-left-color:#22c55e}.tt.pos tr.z-desc td.ps{border-left-color:#ef4444}
+.tt .fo{white-space:nowrap}.f{display:inline-block;width:17px;height:17px;line-height:17px;border-radius:50%;font-size:9.5px;font-style:normal;font-weight:800;text-align:center;margin-left:2px;color:#fff}
+.f.g{background:#16a34a}.f.e{background:#64748b}.f.p{background:#dc2626}
+.ley{display:flex;flex-wrap:wrap;gap:14px;margin-top:10px}.ley i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px;vertical-align:-1px}
+.ley .z-ucl{background:#3b82f6}.ley .z-uel{background:#f97316}.ley .z-uecl{background:#22c55e}.ley .z-desc{background:#ef4444}
+.pills.tj{margin:0}.pills.tj button{padding:4px 10px;font-size:12.5px}
+p.dia{margin:14px 0 2px;color:var(--mut);font-size:13px;text-transform:capitalize}
+@media(max-width:560px){.tt .fo{display:none}}
+.home2{margin-top:14px}.home2 .card{margin:0}
+.home>*,.home2>*{min-width:0}.head{flex-wrap:wrap;gap:4px 12px}
+@media(max-width:560px){.tt.pos th:nth-child(7),.tt.pos td:nth-child(7){display:none}.tt td,.tt th{padding:6px 3px}}
