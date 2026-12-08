@@ -69,3 +69,9 @@ td.best b{color:#22c55e}.radar.wide{max-width:none;height:260px}
 .adn{background:var(--card2);border-radius:8px;padding:7px 10px;margin:5px 0}.refbox{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;background:var(--card2);border-radius:10px;padding:10px;margin:8px 0}
 .sfil{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;margin-top:8px}.sfil select,.sfil input[type=number]{background:var(--card2);color:var(--txt);border:1px solid var(--line);border-radius:8px;padding:5px 7px;font:inherit;font-size:13px}
 .ck.in{display:inline-flex;margin-left:6px}.tsc tr.sel td{background:#2e2a5c}.tsc tr[data-sel]{cursor:pointer}.fchip input{background:transparent;border:0;color:var(--txt);font:inherit;font-size:12.5px}
+
+/* fase 5 */
+.busca .res,.busca .res div,.busca .res b{font-size:14px;font-weight:400;letter-spacing:0;line-height:1.4}.busca .res b{font-weight:700}
+.estd .prow{grid-template-columns:240px 1fr}.estd .pv .small{margin-top:2px}
+#fmodo{flex-wrap:wrap}.tsc tr.mut td{opacity:.6}
+@media(max-width:760px){.estd .prow{grid-template-columns:1fr}}
