@@ -21,3 +21,41 @@ td.best{color:#fff;font-weight:800}.radar.sm{max-width:420px}
 .pl{font-size:13px;color:var(--mut)}.pb{position:relative;height:18px;background:var(--card2);border-radius:6px;overflow:hidden;margin:2px 0}
 .pb span{display:block;height:100%;opacity:.85}.pb em{position:absolute;right:8px;top:0;font-size:12px;font-style:normal;line-height:18px;color:#fff}
 .selbar.hide{display:none}
+/* ---- Buscador de jugadores (scouting fase 2) ---- */
+.nl .nlrow{display:flex;gap:8px}.nl input{flex:1;background:var(--card2);color:var(--txt);border:1px solid var(--line);border-radius:10px;padding:11px 14px;font:inherit;font-size:15px}
+.nl .mini{padding:8px 16px;font-size:14px}.crit{margin-top:10px;background:var(--card2);border-radius:10px;padding:10px 14px}.crit ul{margin:6px 0;padding-left:18px}.crit .no{color:#fbbf24;margin:6px 0}
+.sc{display:grid;grid-template-columns:270px 1fr;gap:14px;align-items:start}.sc>section{min-width:0}.sc .card{margin-top:0}
+.filt{position:sticky;top:10px;max-height:calc(100vh - 20px);overflow:auto;padding:12px 14px}
+.filt .fhead{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px}
+.filt details{border-top:1px solid var(--line);padding:8px 0}.filt summary{cursor:pointer;font-weight:700;font-size:14px;list-style:none;display:flex;justify-content:space-between}
+.filt summary::after{content:'+';color:var(--mut)}.filt details[open] summary::after{content:'–'}.filt .cnt{background:var(--acc);color:#0b1220;border-radius:999px;padding:0 7px;font-size:11px;margin-left:auto;margin-right:8px}
+.filt .sb{padding-top:8px;display:flex;flex-direction:column;gap:6px}.ck{display:flex;align-items:center;gap:7px;font-size:13.5px;cursor:pointer}.ck .mut{margin-left:auto;font-size:12px}
+.ck input{accent-color:var(--acc);width:16px;height:16px}.lst-ck{max-height:200px;overflow:auto;display:flex;flex-direction:column;gap:5px;padding-right:4px}
+.mini-s,.filt select,.mrow2 input,.mrow2 select,.rg input{background:var(--card2);color:var(--txt);border:1px solid var(--line);border-radius:8px;padding:6px 8px;font:inherit;font-size:13px;width:100%}
+.fl{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:13px}.rg{display:flex;align-items:center;gap:4px;width:150px}.rg input{width:64px}
+.sl{display:flex;flex-direction:column;font-size:13px;gap:3px}.sl b{float:right}.sl input{accent-color:var(--acc)}
+.mrow2{background:var(--card2);border-radius:8px;padding:7px 8px}.mrow2 .mt{display:flex;justify-content:space-between;font-size:13px;margin-bottom:5px}.mrow2 .mc{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:4px}
+.mrow2 input,.mrow2 select{background:var(--card);padding:5px 6px}.x{background:none;border:0;color:var(--mut);cursor:pointer;font-size:13px}.link{background:none;border:0;color:#7dd3fc;cursor:pointer;font:inherit;font-size:13px;padding:0;text-align:left}
+.fver{display:none;width:100%;margin-top:10px;padding:10px}
+.rhead{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:8px}.rctl{display:flex;gap:6px;align-items:center}
+.rctl select{background:var(--card2);color:var(--txt);border:1px solid var(--line);border-radius:8px;padding:6px 8px;font:inherit;font-size:13px;max-width:220px}
+.ghost2{background:transparent!important;color:var(--txt)!important;border:1px solid var(--line)!important}#filt-m{display:none}
+.chips{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-bottom:8px}.fchip{background:#2e2a5c;border:1px solid #4c1d95;border-radius:999px;padding:3px 6px 3px 10px;font-size:12.5px}
+.fchip button{background:none;border:0;color:var(--mut);cursor:pointer;margin-left:4px}
+.tsc td,.tsc th{padding:6px 5px}.tsc th.sort{cursor:pointer;white-space:nowrap;font-size:11.5px}.tsc th.on{color:var(--acc)}.tsc td.n,.tsc th.n{text-align:right}
+.jn{display:flex;align-items:center;gap:8px;min-width:170px}.jn span{display:flex;flex-direction:column;line-height:1.25}.jn small{color:var(--mut);font-size:11.5px}
+.ph{width:34px;height:34px;border-radius:50%;object-fit:cover;background:var(--card2);flex:none}.jn.big .ph{width:64px;height:64px}.jn.big b{font-size:20px}
+.acc{display:flex;gap:3px;white-space:nowrap}.acc button{background:var(--card2);color:var(--txt);border:1px solid var(--line);border-radius:7px;padding:4px 7px;font:inherit;font-size:12px;cursor:pointer}
+.acc button.on{background:var(--acc);color:#0b1220;border-color:var(--acc)}.mas{display:block;margin:12px auto 0}
+.fichas{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px}.fc{background:var(--card2);border-radius:12px;padding:12px;display:flex;flex-direction:column;gap:8px}
+.fc .fm{display:grid;grid-template-columns:1fr 1fr;gap:6px}.fc .fm div{display:flex;flex-direction:column;font-size:13px}.fc .acc{margin-top:auto}
+.gr{display:flex;gap:8px;align-items:center;padding:4px 0;border-bottom:1px solid var(--line)}.gr .x{margin-left:auto}
+#lsel{background:var(--card2);color:var(--txt);border:1px solid var(--line);border-radius:6px;padding:2px 6px;font:inherit;font-size:12.5px}
+.modal{position:fixed;inset:0;z-index:30;background:#000a;display:flex;justify-content:center;align-items:flex-start;padding:24px 12px;overflow:auto}.modal.hide{display:none}
+.mbox{background:var(--card);border:1px solid var(--line);border-radius:16px;max-width:760px;width:100%;padding:18px 20px;position:relative}.mbox h3{margin:16px 0 4px;font-size:15px}
+.cerrar{position:absolute;right:12px;top:10px;background:var(--card2);border:1px solid var(--line);color:var(--txt);border-radius:50%;width:32px;height:32px;cursor:pointer}
+.kv{display:grid;grid-template-columns:repeat(auto-fill,minmax(110px,1fr));gap:8px;margin:12px 0}.kv div{background:var(--card2);border-radius:8px;padding:8px 10px;display:flex;flex-direction:column}
+.pbar.lg{height:7px}body.noscroll{overflow:hidden}
+@media(max-width:900px){.sc{grid-template-columns:1fr}.filt{display:none;position:fixed;inset:0;z-index:25;max-height:none;border-radius:0;margin:0}.filt.abierto{display:block}.fver{display:block}#filt-m{display:inline-block}}
+.nl input{min-width:0}.nl .nlrow{min-width:0}@media(max-width:560px){nav.tabs{overflow-x:auto;flex-wrap:nowrap;scrollbar-width:none}nav.tabs button{flex:none}.nl input{font-size:14px}}
+.rctl .mini{white-space:nowrap}@media(max-width:560px){.rhead{flex-direction:column;align-items:stretch}.rctl select{flex:1;max-width:none}}
