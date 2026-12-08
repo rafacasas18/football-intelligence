@@ -64,3 +64,8 @@ td.best{color:#fff;font-weight:800}.radar.sm{max-width:420px}
 .ph.sm{width:22px;height:22px;vertical-align:middle}.chip2 img{margin-right:2px}.fdgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
 .ok{color:#22c55e;font-weight:700}.bad{color:#f87171;font-weight:700}.no{color:#fbbf24}.chipck{background:var(--card2);border-radius:999px;padding:4px 10px}
 td.best b{color:#22c55e}.radar.wide{max-width:none;height:260px}
+/* fase 4: roles y parecidos */
+.rtag{display:inline-block;background:#1e3a5f;color:#bae6fd;border-radius:999px;padding:1px 8px;font-size:11px;margin:2px 4px 0 0;white-space:nowrap}
+.adn{background:var(--card2);border-radius:8px;padding:7px 10px;margin:5px 0}.refbox{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;background:var(--card2);border-radius:10px;padding:10px;margin:8px 0}
+.sfil{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;margin-top:8px}.sfil select,.sfil input[type=number]{background:var(--card2);color:var(--txt);border:1px solid var(--line);border-radius:8px;padding:5px 7px;font:inherit;font-size:13px}
+.ck.in{display:inline-flex;margin-left:6px}.tsc tr.sel td{background:#2e2a5c}.tsc tr[data-sel]{cursor:pointer}.fchip input{background:transparent;border:0;color:var(--txt);font:inherit;font-size:12.5px}
