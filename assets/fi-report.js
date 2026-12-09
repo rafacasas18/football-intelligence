@@ -20,6 +20,7 @@
   const fmt = (v, dec = 2) => (v === null || v === undefined ? '–' : (Number.isInteger(+v) ? String(v) : Number(v).toFixed(dec)));
 
   /* ---------- estructura ---------- */
+  const SIN_IA = meta.modelo === 'reglas';
   const SECCIONES = [
     ['resumen', 'Resumen'], ['analitica', 'Analítica'], ['jugadores', 'Jugadores'],
     ['modelo', 'Modelo previo'], ['ia', 'Análisis IA'], ['fuentes', 'Fuentes'],
@@ -39,7 +40,7 @@
     <div class="team"><img src="${esc(P.visitante?.logo)}" alt=""><div class="n vis">${esc(NV)}</div></div></div>
     <p class="mut small center">${esc(fecha(P.fecha))} · ${esc(P.estadio || '')} · Árbitro: ${esc(P.arbitro || '–')}</p></div>
   <h1>${esc(a.titulo || '')}</h1><p class="mut">${esc(a.bajada || '')}</p>
-  <nav class="tabs">${SECCIONES.map(([id, t], i) => `<button data-t="${id}" class="${i ? '' : 'on'}">${t}</button>`).join('')}</nav>
+  <nav class="tabs">${SECCIONES.filter(([id]) => !(SIN_IA && id === 'ia')).map(([id, t], i) => `<button data-t="${id}" class="${i ? '' : 'on'}">${t}</button>`).join('')}</nav>
   ${SECCIONES.map(([id], i) => `<section id="s-${id}" class="${i ? 'hide' : ''}"></section>`).join('')}`;
   root.querySelectorAll('.tabs button').forEach((b) => (b.onclick = () => {
     root.querySelectorAll('.tabs button').forEach((x) => x.classList.toggle('on', x === b));
@@ -51,7 +52,7 @@
   /* ---------- 1. Resumen ---------- */
   const kpi = (l, x, y) => `<div class="kpi"><div class="v"><span class="loc">${x ?? '–'}</span> · <span class="vis">${y ?? '–'}</span></div><div class="l">${l}</div></div>`;
   $('#s-resumen').innerHTML = `
-  <div class="card"><h2>Resumen ejecutivo <span class="badge">Match Analyst</span></h2><p>${esc(a.resumen || '')}</p>
+  <div class="card"><h2>Resumen ejecutivo <span class="badge">${SIN_IA ? 'Resumen automático' : 'Match Analyst'}</span></h2><p>${esc(a.resumen || '')}</p>
    <div class="grid3">${kpi('xG (goles esperados)', SL.expected_goals, SV.expected_goals)}${kpi('Posesión', SL['Ball Possession'], SV['Ball Possession'])}${kpi('Tiros (al arco)', `${SL['Total Shots'] ?? '–'} (${SL['Shots on Goal'] ?? '–'})`, `${SV['Total Shots'] ?? '–'} (${SV['Shots on Goal'] ?? '–'})`)}</div></div>
   <div class="card"><h2>Línea de tiempo <span class="mut small">· tocá un evento para ver el detalle</span></h2><div id="tl"></div><div id="tl-det" class="det mut">Elegí un evento.</div></div>
   <div class="grid2"><div class="card"><h2>Figuras</h2>${(a.figuras || []).map((f) => `<div class="key"><h3 class="${sideCls(f.equipo)}">${esc(f.nombre)}</h3><div>${esc(f.motivo)}</div></div>`).join('')}</div>
@@ -216,7 +217,7 @@
    <li><b>Datos crudos:</b> ${esc(d.fuentes?.datos || 'API-Football')}, actualizados ${esc(String(d.fuentes?.detalle_actualizado || '').slice(0, 16).replace('T', ' '))} UTC.</li>
    <li><b>Métricas calculadas</b> (por 90, percentiles, promedios de temporada, tabla previa): en la base de datos de Football Intelligence con esos mismos datos. Percentiles por posición, liga y temporada, mínimo 270 minutos.</li>
    <li><b>Modelo previo:</b> ${esc(m?.modelo || 'Poisson sobre xG')}. Goles esperados = ataque del local × defensa del visitante × promedio de la liga (y viceversa), con datos anteriores al partido.</li>
-   <li><b>Interpretación:</b> Gemini (${esc(meta.modelo || '')}) con instrucciones de usar solo estos datos. Las secciones marcadas como IA son interpretación, no datos.</li>
+   ${SIN_IA ? '<li><b>Resumen:</b> armado automáticamente por reglas con los datos de este informe, sin IA.</li>' : `<li><b>Interpretación:</b> IA (${esc(meta.modelo || '')}) con instrucciones de usar solo estos datos. Las secciones marcadas como IA son interpretación, no datos.</li>`}
    <li><b>Límites:</b> sin datos de eventos con coordenadas no hay mapas de tiros, de calor ni de pases; sin xA ni pases progresivos.</li>
    <li>Informe generado ${esc(String(meta.generado || '').slice(0, 16).replace('T', ' '))} UTC.</li></ul></div>`;
 
